@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+# dataset is downloaded from Kaggle, not stored here
+*.csv
+archive.zip
